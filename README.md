@@ -10,6 +10,15 @@ This project is a web-based clock application built with Python and Flask. It pr
 
 The application is containerized using Docker. Docker Compose manages the application and Nginx services.
 
+## Docker Hub Repository
+
+**Docker Image:** [fav010/monolith-stopwatch](https://hub.docker.com/r/fav010/monolith-stopwatch)
+
+To pull the image from Docker Hub:
+
+```bash
+docker pull fav010/monolith-stopwatch:latest
+
 ## Technologies Used
 
 - Python 3.12
@@ -41,6 +50,13 @@ monolith/
 ├── .dockerignore
 └── nginx/
     └── default.conf
+└── screenshots/
+    ├── docker-images.png
+    ├── dockerhub-repository.png
+    ├── docker-volumes.png
+    ├── docker-network.png
+    └── docker-compose.png
+README.md/
 ```
 
 ## Building and Running the Application
